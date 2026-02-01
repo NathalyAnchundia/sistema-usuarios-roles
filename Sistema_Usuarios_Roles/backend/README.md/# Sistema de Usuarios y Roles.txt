@@ -1,0 +1,25 @@
+# Sistema de Usuarios y Roles
+
+## Descripción
+Proyecto académico para la gestión de usuarios y roles utilizando Oracle XE.
+
+## Requisitos
+- Oracle Database XE
+- SQL Developer
+
+## Instalación
+1. Abrir SQL Developer
+2. Conectarse a la base de datos
+3. Ejecutar el script SQL del proyecto
+
+## Base de Datos
+- Tabla ROLES
+- Tabla USUARIOS
+- Relación uno a muchos entre roles y usuarios
+
+## Ejecución
+Los datos se insertan y verifican mediante sentencias SQL (SELECT).
+
+## Autor
+Nathaly Anchundia
+Correo: nathaly@mail.com

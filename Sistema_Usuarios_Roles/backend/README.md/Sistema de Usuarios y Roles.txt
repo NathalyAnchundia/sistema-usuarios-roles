@@ -1,0 +1,14 @@
+Sistema de Usuarios y Roles
+
+Descripcion
+Proyecto academico para la gestion de usuarios y roles.
+
+Instalacion
+1. Descargar el proyecto
+2. Abrir la carpeta backend
+3. Configurar variables de entorno
+4. Ejecutar el servidor
+
+Ejecucion
+Backend: node server.js
+Base de datos: MySQL u Oracle
